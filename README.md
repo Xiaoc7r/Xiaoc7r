@@ -15,7 +15,9 @@
 <p>
   <a href="https://www.xiaohongshu.com/user/profile/60b8c2770000000020024532">
   </a>
-做无意义的事。
+I make things for fun. 
+  
+Some of them turn out to be useful :)
 </p>
 
 <br clear="both"/>
